@@ -1,7 +1,7 @@
-Every xml node represents widget or [Node](Rendering.md#Node).
+Every xml node represents widget or [Node](Rendering#Node).
 Tag namespace is interpreted as a module and tag name is used as a class name.
 
-For example, the following XML code is [rendered](Rendering.md) a tkinter.Button widget:
+For example, the following XML code is [rendered](Rendering) a tkinter.Button widget:
 ```xml
 <Button xmlns='tkinter' />
 ```
@@ -11,7 +11,7 @@ Xml attributes are used to set properties
 <Button text="Button text" />
 ```
 
-[Setters](Setters.md) are used for setting attributes in other ways.
+[Setters](Setters) are used for setting attributes in other ways.
 The following example uses `call` setter to call `pack` method for `tkinter.Button`:
 ```xml
 <Button
@@ -20,7 +20,7 @@ The following example uses `call` setter to call `pack` method for `tkinter.Butt
     text="Button text" />
 ```
 
-[Expressions](Expressions.md) are used to evaluate values.  
+[Expressions](Expressions) are used to evaluate values.  
 For example, the following XML code uses an expression to display the platform on which the code is running in a `tkinter.Label` widget:
 ```xml
 <Label
@@ -28,7 +28,7 @@ For example, the following XML code uses an expression to display the platform o
     text="{platform.platform()}" />
 ```
 
-[Bindings](Binding.md) are used to bind widget attributes to view model values.
+[Bindings](Binding) are used to bind widget attributes to view model values.
 
 In the following example `value` view model property is bound to `text` of `tkinter.Label`:
 ```python

@@ -16,4 +16,4 @@ Attribute value cannot be partially expression. For example
 
 Here label text will be interpreted as plain text: `"{len(items)} items"`
 
-Expressions use [node globals](Rendering.md#Node-globals) as python expression globals.
+Expressions use [node globals](Rendering#Node-globals) as python expression globals.

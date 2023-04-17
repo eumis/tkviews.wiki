@@ -68,7 +68,7 @@ use_pipeline(get_custom_widget_pipeline(), 'tkinter.ttk')
 
 ## Node globals
 
-Node globals is a dictionary with values, which are used as globals for [Expressions](Expressions.md).
+Node globals is a dictionary with values, which are used as globals for [Expressions](Expressions).
 
 Parent globals are available in child nodes. For example
 
